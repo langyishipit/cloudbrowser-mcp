@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.langyishipit/cloudbrowser",
+  "title": "Cloudbrowser MCP",
+  "description": "Run supported Playwright tools in an authorized persistent Chrome browser and watch in Live View.",
+  "websiteUrl": "https://cloudbrowser.tv/docs/mcp",
+  "repository": {
+    "url": "https://github.com/langyishipit/cloudbrowser-mcp",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://cloudbrowser.tv/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer token with the Cloudbrowser MCP audience and permissions for the tools you use.",
+          "isRequired": true,
+          "isSecret": true,
+          "value": "Bearer {cloudbrowser_mcp_token}"
+        }
+      ]
+    }
+  ]
+}
