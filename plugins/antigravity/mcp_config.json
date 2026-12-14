@@ -1,0 +1,22 @@
+{
+  "mcpServers": {
+    "inventory": {
+      "url": "https://cloudbrowser.tv/mcp",
+      "headers": {
+        "Authorization": "Bearer ${CLOUDBROWSER_READ_TOKEN}"
+      },
+      "variables": [
+        {
+          "name": "CLOUDBROWSER_READ_TOKEN",
+          "title": "Cloudbrowser read-only API token",
+          "description": "Create a workspace API token with only the browsers:read scope.",
+          "link": "https://cloudbrowser.tv/docs/api-tokens"
+        }
+      ],
+      "enabledTools": [
+        "list_browsers",
+        "cloudbrowser_get_usage"
+      ]
+    }
+  }
+}

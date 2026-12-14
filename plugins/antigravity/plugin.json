@@ -1,0 +1,25 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "cloudbrowser",
+  "displayName": "Cloudbrowser",
+  "version": "0.1.0",
+  "description": "Check the status of your Cloudbrowser workspace browsers and review runtime usage from Google Antigravity with a read-only API token.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "List my running Cloudbrowser browsers and show their names and statuses.",
+    "Summarize my Cloudbrowser runtime usage for the current billing period."
+  ],
+  "author": {
+    "name": "Cloudbrowser",
+    "url": "https://cloudbrowser.tv/"
+  },
+  "homepage": "https://cloudbrowser.tv/virtual-browser",
+  "keywords": [
+    "cloud browser",
+    "workspace inventory",
+    "runtime usage",
+    "chrome"
+  ],
+  "repository": "https://github.com/langyishipit/cloudbrowser-mcp",
+  "license": "MIT"
+}
